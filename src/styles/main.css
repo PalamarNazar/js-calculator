@@ -1,0 +1,10 @@
+@import 'globals.css';
+@import 'variables.css';
+@import 'normalize.css';
+@import 'utils.css';
+@import 'fonts.css';
+
+@import './components/button.css';
+@import './components/changer-theme.css';
+@import './components/calc-controls.css';
+@import './components/calc.css';

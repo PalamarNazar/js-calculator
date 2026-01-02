@@ -8,76 +8,83 @@
     <script type="module" src="scripts/main.js"></script>
     <title>Calculator</title>
 </head>
-<body>
+<body class="">
+    <button type="button" class="changer-theme">
+        <span class="changer-theme__theme changer-theme__light is-active" aria-label="theme-ligth">light</span>
+        <span class="changer-theme__theme changer-theme__dark" aria-label="theme-dark">dark</span>
+    </button>
     <header><h1 class="visually-hidden">Calculator</h1></header>
     <main>
         <div class="calc">
-            <input class="calc__input" type="text" 
-            inputmode="decimal" 
-            pattern="[0-9+\-*/= ]*" 
-            autocomplete="off" 
-            spellcheck="false" 
-            id="calcuation-operation" 
-            aria-label="calculation"
-            >
-            <span class="calc__result" aria-labelledby="calcuation-operation" aria-label="calculation result">=12,454</span>
+            <div class="calc__operition-field">
+                <input class="calc__input" type="text" 
+                inputmode="decimal" 
+                pattern="[0-9+\-*/=]*" 
+                autocomplete="off" 
+                spellcheck="false" 
+                name="calculation"
+                id="calcuation-operation" 
+                aria-label="calculation"
+                >
+                <output class="calc__result" aria-labelledby="calculation-operation" aria-label="calculation result"><span>=187623</span></output>
+            </div>
             <div class="calc__controls calc-controls">
-                    <button type="button" class="calc-controls__button" id="button-e" aria-label="button-e">
+                    <button type="button" class="calc-controls__button button button--flat" id="button-e" aria-label="button-e">
                         <svg width="10" height="11" viewBox="0 0 10 11" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M9.72 4.608C9.72 4.944 9.696 5.238 9.648 5.49H2.016C2.052 6.51 2.334 7.266 2.862 7.758C3.39 8.25 4.044 8.496 4.824 8.496C5.508 8.496 6.084 8.322 6.552 7.974C7.032 7.626 7.326 7.164 7.434 6.588H9.63C9.498 7.284 9.222 7.902 8.802 8.442C8.382 8.982 7.836 9.408 7.164 9.72C6.492 10.02 5.742 10.17 4.914 10.17C3.954 10.17 3.102 9.966 2.358 9.558C1.626 9.15 1.05 8.562 0.63 7.794C0.21 7.026 0 6.12 0 5.076C0 4.044 0.21 3.144 0.63 2.376C1.05 1.608 1.626 1.02 2.358 0.612C3.102 0.204 3.954 0 4.914 0C5.886 0 6.732 0.204 7.452 0.612C8.184 1.008 8.742 1.56 9.126 2.268C9.522 2.964 9.72 3.744 9.72 4.608ZM7.65 4.554C7.674 3.906 7.56 3.366 7.308 2.934C7.068 2.49 6.732 2.166 6.3 1.962C5.88 1.746 5.418 1.638 4.914 1.638C4.11 1.638 3.438 1.884 2.898 2.376C2.358 2.868 2.064 3.594 2.016 4.554H7.65Z" fill="#7CC9FF" />
                         </svg>
                     </button>
-                    <button type="button" class="calc-controls__button" id="button-u" aria-label="button-u">
+                    <button type="button" class="calc-controls__button button button--flat" id="button-u" aria-label="button-u">
                         <svg width="10" height="15" viewBox="0 0 10 15" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M9.378 0V9.918H7.308V7.848C7.056 8.556 6.636 9.102 6.048 9.486C5.472 9.87 4.794 10.062 4.014 10.062C3.618 10.062 3.246 9.99 2.898 9.846C2.55 9.702 2.268 9.468 2.052 9.144V14.634H0V0H2.052V5.166C2.052 6.174 2.292 6.942 2.772 7.47C3.264 7.998 3.918 8.262 4.734 8.262C5.514 8.262 6.138 8.01 6.606 7.506C7.074 6.99 7.308 6.24 7.308 5.256V0H9.378Z" fill="#7CC9FF" />
                         </svg>
                     </button>
-                    <button type="button" class="calc-controls__button" id="button-sin" aria-label="button-sin">
+                    <button type="button" class="calc-controls__button button button--flat" id="button-sin" aria-label="button-sin">
                         <svg width="24" height="15" viewBox="0 0 24 15" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M3.672 3.96C4.836 3.96 5.766 4.26 6.462 4.86C7.17 5.448 7.602 6.24 7.758 7.236H5.814C5.73 6.696 5.496 6.264 5.112 5.94C4.74 5.604 4.242 5.436 3.618 5.436C3.102 5.436 2.7 5.562 2.412 5.814C2.136 6.054 1.998 6.384 1.998 6.804C1.998 7.116 2.1 7.368 2.304 7.56C2.508 7.752 2.76 7.902 3.06 8.01C3.372 8.118 3.81 8.238 4.374 8.37C5.118 8.538 5.718 8.712 6.174 8.892C6.642 9.072 7.038 9.36 7.362 9.756C7.698 10.14 7.866 10.668 7.866 11.34C7.866 12.168 7.548 12.84 6.912 13.356C6.288 13.872 5.442 14.13 4.374 14.13C3.138 14.13 2.136 13.842 1.368 13.266C0.612 12.69 0.156 11.886 0 10.854H1.998C2.058 11.394 2.298 11.832 2.718 12.168C3.138 12.504 3.69 12.672 4.374 12.672C4.866 12.672 5.25 12.546 5.526 12.294C5.814 12.03 5.958 11.7 5.958 11.304C5.958 10.956 5.85 10.68 5.634 10.476C5.418 10.272 5.148 10.116 4.824 10.008C4.5 9.888 4.056 9.768 3.492 9.648C2.772 9.48 2.184 9.312 1.728 9.144C1.284 8.976 0.9 8.706 0.576 8.334C0.264 7.95 0.108 7.434 0.108 6.786C0.108 5.946 0.42 5.268 1.044 4.752C1.68 4.224 2.556 3.96 3.672 3.96Z" fill="#7CC9FF" />
                             <path d="M9.63577 1.206C9.63577 0.858001 9.75577 0.570001 9.99577 0.342C10.2358 0.114 10.5538 0 10.9498 0C11.3458 0 11.6638 0.114 11.9038 0.342C12.1558 0.570001 12.2818 0.858001 12.2818 1.206C12.2818 1.554 12.1558 1.836 11.9038 2.052C11.6638 2.268 11.3458 2.376 10.9498 2.376C10.5538 2.376 10.2358 2.268 9.99577 2.052C9.75577 1.836 9.63577 1.554 9.63577 1.206ZM11.9758 4.086V14.004H9.92377V4.086H11.9758Z" fill="#7CC9FF" />
                             <path d="M20.0029 3.924C21.1549 3.924 22.0789 4.296 22.7749 5.04C23.4709 5.784 23.8189 6.846 23.8189 8.226V14.004H21.7669V8.442C21.7669 7.554 21.5389 6.87 21.0829 6.39C20.6269 5.898 20.0029 5.652 19.2109 5.652C18.3949 5.652 17.7409 5.916 17.2489 6.444C16.7569 6.96 16.5109 7.722 16.5109 8.73V14.004H14.4589V4.086H16.5109V6.264C16.7749 5.52 17.2189 4.944 17.8429 4.536C18.4669 4.128 19.1869 3.924 20.0029 3.924Z" fill="#7CC9FF" />
                         </svg>
                     </button>
-                    <button type="button" class="calc-controls__button" id="button-deg" aria-label="button-deg">
+                    <button type="button" class="calc-controls__button button button--flat" id="button-deg" aria-label="button-deg">
                         <svg width="34" height="19" viewBox="0 0 34 19" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M4.482 3.276C5.382 3.276 6.15 3.498 6.786 3.942C7.422 4.386 7.866 4.974 8.118 5.706V0H10.188V13.32H8.118V11.016C7.866 11.748 7.422 12.336 6.786 12.78C6.15 13.224 5.382 13.446 4.482 13.446C3.618 13.446 2.844 13.242 2.16 12.834C1.488 12.426 0.96 11.838 0.576 11.07C0.192 10.302 0 9.396 0 8.352C0 7.32 0.192 6.42 0.576 5.652C0.96 4.884 1.488 4.296 2.16 3.888C2.844 3.48 3.618 3.276 4.482 3.276ZM5.112 5.076C4.2 5.076 3.468 5.37 2.916 5.958C2.376 6.534 2.106 7.332 2.106 8.352C2.106 9.372 2.376 10.176 2.916 10.764C3.468 11.34 4.2 11.628 5.112 11.628C5.688 11.628 6.204 11.496 6.66 11.232C7.116 10.956 7.476 10.572 7.74 10.08C8.004 9.588 8.136 9.012 8.136 8.352C8.136 7.704 8.004 7.134 7.74 6.642C7.476 6.138 7.116 5.754 6.66 5.49C6.204 5.214 5.688 5.076 5.112 5.076Z" fill="#7CC9FF" />
                             <path d="M21.8665 7.884C21.8665 8.22 21.8425 8.514 21.7945 8.766H14.1625C14.1985 9.786 14.4805 10.542 15.0085 11.034C15.5365 11.526 16.1905 11.772 16.9705 11.772C17.6545 11.772 18.2305 11.598 18.6985 11.25C19.1785 10.902 19.4725 10.44 19.5805 9.864H21.7765C21.6445 10.56 21.3685 11.178 20.9485 11.718C20.5285 12.258 19.9825 12.684 19.3105 12.996C18.6385 13.296 17.8885 13.446 17.0605 13.446C16.1005 13.446 15.2485 13.242 14.5045 12.834C13.7725 12.426 13.1965 11.838 12.7765 11.07C12.3565 10.302 12.1465 9.396 12.1465 8.352C12.1465 7.32 12.3565 6.42 12.7765 5.652C13.1965 4.884 13.7725 4.296 14.5045 3.888C15.2485 3.48 16.1005 3.276 17.0605 3.276C18.0325 3.276 18.8785 3.48 19.5985 3.888C20.3305 4.284 20.8885 4.836 21.2725 5.544C21.6685 6.24 21.8665 7.02 21.8665 7.884ZM19.7965 7.83C19.8205 7.182 19.7065 6.642 19.4545 6.21C19.2145 5.766 18.8785 5.442 18.4465 5.238C18.0265 5.022 17.5645 4.914 17.0605 4.914C16.2565 4.914 15.5845 5.16 15.0445 5.652C14.5045 6.144 14.2105 6.87 14.1625 7.83H19.7965Z" fill="#7CC9FF" />
                             <path d="M27.8258 3.276C28.7257 3.276 29.4937 3.498 30.1297 3.942C30.7657 4.386 31.2157 4.974 31.4797 5.706V3.402H33.5318V13.428C33.5318 14.352 33.3398 15.168 32.9558 15.876C32.5838 16.596 32.0437 17.16 31.3357 17.568C30.6277 17.976 29.7878 18.18 28.8158 18.18C27.4237 18.18 26.2957 17.85 25.4317 17.19C24.5798 16.53 24.0457 15.636 23.8298 14.508H25.8637C26.0317 15.096 26.3557 15.552 26.8357 15.876C27.3157 16.212 27.9277 16.38 28.6717 16.38C29.4877 16.38 30.1597 16.128 30.6877 15.624C31.2157 15.12 31.4797 14.388 31.4797 13.428V11.016C31.2157 11.748 30.7657 12.336 30.1297 12.78C29.4937 13.224 28.7257 13.446 27.8258 13.446C26.9618 13.446 26.1877 13.242 25.5037 12.834C24.8317 12.426 24.3037 11.838 23.9197 11.07C23.5357 10.302 23.3438 9.396 23.3438 8.352C23.3438 7.32 23.5357 6.42 23.9197 5.652C24.3037 4.884 24.8317 4.296 25.5037 3.888C26.1877 3.48 26.9618 3.276 27.8258 3.276ZM28.4557 5.076C27.5437 5.076 26.8117 5.37 26.2597 5.958C25.7197 6.534 25.4497 7.332 25.4497 8.352C25.4497 9.372 25.7197 10.176 26.2597 10.764C26.8117 11.34 27.5437 11.628 28.4557 11.628C29.0317 11.628 29.5478 11.496 30.0037 11.232C30.4597 10.956 30.8197 10.572 31.0837 10.08C31.3477 9.588 31.4797 9.012 31.4797 8.352C31.4797 7.704 31.3477 7.134 31.0837 6.642C30.8197 6.138 30.4597 5.754 30.0037 5.49C29.5478 5.214 29.0317 5.076 28.4557 5.076Z" fill="#7CC9FF" />
                         </svg>
                     </button>
-                    <button type="button" class="calc-controls__button color-gray" id="button-Ac">
+                    <button type="button" class="calc-controls__button button color-gray" id="button-Ac">
                         Ac
                     </button>
-                    <button type="button" class="calc-controls__button color-gray" id="button-back" aria-label="button-back">
+                    <button type="button" class="calc-controls__button button color-gray" id="button-back" aria-label="button-back">
                         <svg width="22" height="18" viewBox="0 0 22 18" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M6.33315 1.11994e-08H20.7981C21.0634 1.11994e-08 21.3177 0.105357 21.5053 0.292893C21.6928 0.48043 21.7981 0.734784 21.7981 1V17C21.7981 17.2652 21.6928 17.5196 21.5053 17.7071C21.3177 17.8946 21.0634 18 20.7981 18H6.33315C6.16856 18 6.0065 17.9594 5.86137 17.8818C5.71623 17.8042 5.5925 17.6919 5.50115 17.555L0.16815 9.555C0.0585107 9.39067 0 9.19755 0 9C0 8.80245 0.0585107 8.60933 0.16815 8.445L5.50115 0.445C5.5925 0.308084 5.71623 0.195832 5.86137 0.118205C6.0065 0.0405779 6.16856 -2.46193e-05 6.33315 1.11994e-08ZM6.86815 2L2.20215 9L6.86815 16H19.7981V2H6.86815ZM12.7982 7.586L15.6262 4.757L17.0411 6.172L14.2121 9L17.0411 11.828L15.6262 13.243L12.7982 10.414L9.97015 13.243L8.55515 11.828L11.3842 9L8.55515 6.172L9.97015 4.757L12.7982 7.586Z" fill="#858585" />
                         </svg>
                     </button>
-                    <button type="button" class="calc-controls__button color-dark-blue" id="button-slash" aria-label="button-slash">
+                    <button type="button" class="calc-controls__button button color-dark-blue" id="button-slash" aria-label="button-slash">
                         <svg width="12" height="27" viewBox="0 0 12 27" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M12 0L3.47781 27H0L8.52219 0H12Z" fill="#109DFF" />
                         </svg>
                     </button>
-                    <button type="button" class="calc-controls__button color-dark-blue" id="button-mul" aria-label="button-mul">
+                    <button type="button" class="calc-controls__button button color-dark-blue" id="button-mul" aria-label="button-mul">
                         <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M10.5561 1.81915L12 4.37234L7.60428 6L12 7.59575L10.5241 10.2447L6.86631 7.34043L7.57219 12H4.58824L5.22995 7.34043L1.54011 10.3085L0 7.59575L4.36364 5.96809L0.0320855 4.37234L1.47594 1.78724L5.22995 4.65957L4.55615 0H7.57219L6.86631 4.65957L10.5561 1.81915Z" fill="#109DFF" />
                         </svg>
                     </button>
-                    <button type="button" class="calc-controls__button" id="button-7">7</button>
-                    <button type="button" class="calc-controls__button" id="button-8">8</button>
-                    <button type="button" class="calc-controls__button" id="button-9">9</button>
-                    <button type="button" class="calc-controls__button color-dark-blue" id="button-minus">-</button>
-                    <button type="button" class="calc-controls__button" id="button-4">4</button>
-                    <button type="button" class="calc-controls__button" id="button-5">5</button>
-                    <button type="button" class="calc-controls__button" id="button-6">6</button>
-                    <button type="button" class="calc-controls__button color-dark-blue" id="button-plus">+</button>
-                    <button type="button" class="calc-controls__button" id="button-1">1</button>
-                    <button type="button" class="calc-controls__button" id="button-2">2</button>
-                    <button type="button" class="calc-controls__button" id="button-3">3</button>
-                    <button type="button" class="calc-controls__button color-dark-blue" id="button-0">0</button>
-                    <button type="button" class="calc-controls__button" id="button-dot">.</button>
-                    <button type="button" class="calc-controls__button color-opacity" id="button-result">=</button>
+                    <button type="button" class="calc-controls__button button" id="button-7">7</button>
+                    <button type="button" class="calc-controls__button button" id="button-8">8</button>
+                    <button type="button" class="calc-controls__button button" id="button-9">9</button>
+                    <button type="button" class="calc-controls__button button color-dark-blue" id="button-minus">-</button>
+                    <button type="button" class="calc-controls__button button" id="button-4">4</button>
+                    <button type="button" class="calc-controls__button button" id="button-5">5</button>
+                    <button type="button" class="calc-controls__button button" id="button-6">6</button>
+                    <button type="button" class="calc-controls__button button color-dark-blue" id="button-plus">+</button>
+                    <button type="button" class="calc-controls__button button" id="button-1">1</button>
+                    <button type="button" class="calc-controls__button button" id="button-2">2</button>
+                    <button type="button" class="calc-controls__button button" id="button-3">3</button>
+                    <button type="button" class="calc-controls__button button color-dark-blue" id="button-0">0</button>
+                    <button type="button" class="calc-controls__button button" id="button-dot">.</button>
+                    <button type="button" class="calc-controls__button button color-opacity" id="button-result">=</button>
             </div>
         </div>
     </main>

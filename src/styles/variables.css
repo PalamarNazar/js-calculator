@@ -1,0 +1,66 @@
+:root {
+    --color-gray-ligth: #818181;
+    --color-gray-dark: #858585;
+
+    --color-gray-dt: #a5a5a5;
+    --color-gray-button-dt: #616161;
+
+    --color-white: #fff;
+    --gradient-white-button: linear-gradient(127deg, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0.4) 100%);
+
+    --color-dark: #424242;
+    --color-dark-dt: #303136;
+
+    
+    --color-calc-white: #f7f8fb;
+    --gradient-calc-dt: linear-gradient(223deg, #17181a 0%, #17181a 100%);
+    
+    --color-blue-elements: #7cc9ff;
+    --color--blue-base-dt: #29a8ff;
+    
+    --color-blue-controls-dt: #339dff;
+
+    --color-blue-bg: #daf0ff;
+
+    --color-blue-shadow: rgba(96, 190, 255, 0.55);
+    --color-blue-shadow-dt: rgba(0, 107, 181, 0.63);
+
+    --color-blue-button: #ade2ff;
+    --color-blue-button-dark:  #1991ff;
+    --color-blue-shadow-botton: #19acff;
+    --color-blue-ligth: #b2daff;
+    --color-blue-base: #38b9ff;
+    --color-blue-dark: #109dff;
+
+    --color-blue-button-dt: #005db2;
+    --color-blue-button-ligth-dt: #1991ff;
+
+    --button-box-shadow: -9px 13px 23px 0 rgba(0, 163, 255, 0.65), inset -3px 4px 11px 0 #b0dfff;
+    
+    --result-box-shadow: -9px 13px 23px 0 rgba(0, 163, 255, 0.65), inset -3px 4px 11px 0 #b0dfff;
+    
+    --base-changer-color: var(--color-dark);
+
+    --color-button-changer: var(--color-white);
+
+    --transition-duration: 0.2s;
+
+    /* =================================================================================================== */
+
+    --color-calc: var(--color-calc-white);
+    --color-text-result: var(--color-dark);
+
+    --color-svg: var(--color-blue-elements);
+    
+    --color-bg-buttons: var(--color-white);
+    --color-bg-gradient: var(--gradient-white-button);
+    --color-bg-button-controls: var(--color-blue-button);
+
+    --color-gray-buttons: var(--color-gray-dark); 
+    --color-bg-gray: var(--color-white);
+
+    --color-blue-elements: var(--color-blue-dark);
+    --color-base: var(--color-blue-base);
+
+    --color-box-shadow: var(--color-blue-shadow);
+}

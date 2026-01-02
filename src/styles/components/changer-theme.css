@@ -1,0 +1,27 @@
+.changer-theme {
+    position: fixed;
+    display: flex;
+    align-items: center;
+    top: 3%;
+    left: 5%;
+    border: none;
+    border-radius: 50px;
+    background-color: var(--base-changer-color);
+    color: var(--color-button-changer);
+    padding: 4px 3px;
+
+    outline-color: var(--color-dark);
+}
+
+.changer-theme__theme {
+    font-weight: 500;
+    padding: 5px 10px;
+}
+.changer-theme::before {
+    content: "";
+    position: absolute;
+    width: 50%;
+    height: 85%;
+    border: 3px solid var(--color-button-changer);
+    border-radius: 20px;
+}

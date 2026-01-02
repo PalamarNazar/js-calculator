@@ -1,0 +1,39 @@
+.calc-controls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    gap: clamp(10px, 3vw, 20px);
+}
+.calc-controls__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(18px, 2vw, 32px);
+    width: 100%;
+    color: var(--color-blue-base);
+}
+
+.calc-controls__button:hover {
+    opacity: 0.7;
+}
+
+.calc-controls__button#button-plus {
+    grid-row: span 2;
+    height: clamp(64px, 7vw, 92px);
+}
+
+.calc-controls__button#button-result {
+    height: clamp(68px, 7vw, 96px);
+    margin-top: clamp(-28px, 2vw, -39px);
+    background: var(--color-blue-button-dark);
+    box-shadow: var(--result-box-shadow);
+}
+
+.calc-controls__button#button-0 {
+    grid-column: span 2;
+    max-width: 100%;
+}
+
+.calc-controls__button>svg {
+    width: clamp(50%, 2vw, 100%);
+}

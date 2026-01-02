@@ -1,0 +1,16 @@
+.button {
+    border: none;
+    background: var(--color-bg-gradient);
+    border-radius: clamp(8px, 3vw, 16px);
+    max-width: clamp(70%, 10vw, 100%);
+    padding: 6px 4px;
+
+}
+button.button--gray {
+    background: var(--color-bg-gradient);
+}
+
+.button.button--flat {
+    width: 62px;
+    height: 40px;
+}

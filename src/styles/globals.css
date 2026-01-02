@@ -1,0 +1,47 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100svh;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    background-color: var(--color-blue-bg);
+
+}
+body.dark-theme {
+    --color-calc: var(--gradient-calc-dt);
+    --color-text-result: var(--color-white);
+
+    --color-svg: var(--color-blue-elements-dt);
+    
+    --color-bg-buttons: var(--color-dark-dt);
+    --color-bg-gradient: var(--color-dark-dt);
+    --color-bg-button-controls: var(--color-blue-button-dt);
+
+    --color-gray-buttons: var(--color-gray-dt); 
+    --color-bg-gray: var(--color-gray-button-dt);
+
+    --color-blue-elements: var(--color-blue-controls-dt);
+    --color-base: var(--color--blue-base-dt);
+
+    --color-box-shadow: var(--color-blue-shadow-dt);
+
+    --base-changer-color: var(--color-white);
+
+    --color-button-changer: var(--color-dark);
+    
+    --result-box-shadow: none;
+}
+
+
+a,
+button {
+    transition-duration: var(--transition-duration);
+}
+
+:focus-visible {
+    outline: 2px dashed var(--base-changer-color);
+    outline-offset: 4px;
+    transition-duration: 0s;
+}
