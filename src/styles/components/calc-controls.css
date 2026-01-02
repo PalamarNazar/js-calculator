@@ -2,13 +2,13 @@
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     justify-items: center;
-    gap: clamp(10px, 3vw, 20px);
+    gap: clamp(8px, 0.8vw, 20px);
 }
 .calc-controls__button {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: clamp(18px, 2vw, 32px);
+    font-size: clamp(14px, 1.5vw, 32px);
     width: 100%;
     color: var(--color-blue-base);
 }
@@ -19,12 +19,12 @@
 
 .calc-controls__button#button-plus {
     grid-row: span 2;
-    height: clamp(64px, 7vw, 92px);
+    height: clamp(42px, 5.2vw, 92px);
 }
 
 .calc-controls__button#button-result {
-    height: clamp(68px, 7vw, 96px);
-    margin-top: clamp(-28px, 2vw, -39px);
+    height: clamp(55px, 5vw, 96px);
+    margin-top: clamp(-28px, 5vw, -39px);
     background: var(--color-blue-button-dark);
     box-shadow: var(--result-box-shadow);
 }
@@ -33,7 +33,10 @@
     grid-column: span 2;
     max-width: 100%;
 }
+.calc-controls__button#button-slash {
+    font-weight: 600;
+}
 
 .calc-controls__button>svg {
-    width: clamp(50%, 2vw, 100%);
+    width: clamp(50%, 2vw, 100%);;
 }

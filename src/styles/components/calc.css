@@ -1,7 +1,7 @@
 .calc {
     position: relative;
     background: var(--color-calc);
-    border-radius: 39px;
+    border-radius: clamp(28px, 5vw, 39px);
     padding: clamp(25px, 2vw, 40px) clamp(20px, 5vw, 35px);
 }
 .calc::after {
