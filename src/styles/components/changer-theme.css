@@ -17,11 +17,17 @@
     font-weight: 500;
     padding: 5px 10px;
 }
-.changer-theme::before {
+.switch-wrapper {
     content: "";
     position: absolute;
     width: 50%;
     height: 85%;
     border: 3px solid var(--color-button-changer);
+    transition-duration: var(--transition-duration);
     border-radius: 20px;
+}
+.switch-wrapper.is-active {
+    --transform: 90%;
+
+    transform: translateX(var(--transform));
 }

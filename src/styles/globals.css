@@ -9,7 +9,7 @@ body {
     background-color: var(--color-blue-bg);
 
 }
-body.dark-theme {
+html.dark-theme {
     --color-calc: var(--gradient-calc-dt);
     --color-text-result: var(--color-white);
 
